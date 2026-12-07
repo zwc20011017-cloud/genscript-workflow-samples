@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Workflow Samples</title><link rel="stylesheet" href="style.css"><script src="work-demos.js" defer></script></head><body><main><section class="band" id="demos"><div class="wrap section">
+<div class="section-head"><p class="eyebrow">WORKFLOW SAMPLES</p><h2>Workflow demos</h2><p>Interactive recreations with fictional data. They show the workflow, not the original software, internal records, or measured company results.</p></div>
+<article class="hr-case demo" aria-labelledby="hr-title">
+<div class="demo-intro"><p class="tag">GENSCRIPT HR · EXCEL VBA + WORD</p><h3 id="hr-title">Employee change notice generator</h3><p>I wrote a VBA tool to turn rows in an HR workbook into individual Word notices. It handled both salary and non-salary changes so HR could generate a batch instead of filling each notice by hand.</p></div>
+<div class="hr-body"><div class="hr-input">
+<label for="notice-type">Choose a fictional change record</label>
+<select id="notice-type"><option value="salary">Jordan Lee · Salary change</option><option value="role">Alex Rivera · Role change</option></select>
+<dl class="notice-data" id="notice-data"><div><dt>Employee</dt><dd>Jordan Lee</dd></div><div><dt>Effective date</dt><dd>Feb 1, 2027</dd></div><div><dt>Annual base salary</dt><dd>$62,000 to $67,000</dd></div></dl>
+<button type="button" class="button primary" id="generate-notice">Generate example notice</button>
+<p id="notice-status" role="status"></p>
+<a class="text-link" href="../samples/EmployeeNoticeDemo.bas" download>Download recreated VBA module</a>
+</div><div class="notice-paper"><p class="tag">WORD DOCUMENT PREVIEW · FICTIONAL</p><h4 id="notice-heading">Employee change notice</h4><div id="notice-text"><p>Generate a notice to see the selected row become a document.</p></div></div></div>
+</article>
+<div class="demo-grid">
+<article class="demo" aria-labelledby="asset-title">
+<div class="demo-intro"><p class="tag">ASSET RECEIVING</p><h3 id="asset-title">Batch intake workbook</h3><p>Enter shared details once, scan each device, then review an import-ready table. My Python workflow generated an Excel workbook for batch import instead of entering assets one at a time.</p></div>
+<ol class="demo-flow"><li>Set batch details</li><li>Scan sample devices</li><li>Review export</li></ol>
+<div class="demo-panel"><label for="batch-type">Device type for this batch</label><select id="batch-type"><option>Laptop</option><option>Monitor</option><option>Docking station</option></select>
+<div class="demo-actions"><button type="button" id="scan-device" class="button primary">Simulate device scan</button><button type="button" id="reset-intake" class="button secondary">Reset</button></div>
+<p id="asset-status" role="status">Scan a fictional device to add a row.</p>
+<div class="table-scroll" tabindex="0" aria-label="Batch import preview"><table><caption>Batch import preview</caption><thead><tr><th scope="col">Asset ID</th><th scope="col">Device</th><th scope="col">Serial</th></tr></thead><tbody id="asset-rows"><tr><td colspan="3">No devices scanned yet.</td></tr></tbody></table></div>
+<button type="button" id="download-batch" class="button secondary" disabled>Download sample CSV</button><p class="demo-note">The original output was Excel. This demo exports a fictional CSV you can open in Excel.</p></div>
+</article>
+<article class="demo" aria-labelledby="stock-title">
+<div class="demo-intro"><p class="tag">SUPPLY MONITORING · PROTOTYPE VIEW</p><h3 id="stock-title">Stock checkout &amp; alerts</h3><p>Simulate checking out a supply item. The stock count drops by one and a restock flag appears when the count falls below the safety level.</p></div>
+<ol class="demo-flow"><li>Select a supply</li><li>Simulate checkout</li><li>Check restock flags</li></ol>
+<div class="demo-panel"><label for="supply-item">Sample supply item</label><select id="supply-item"><option value="toner">Toner cartridge</option><option value="labels">Label roll</option><option value="cables">USB-C cable</option></select>
+<div class="demo-actions"><button type="button" id="scan-supply" class="button primary">Simulate checkout</button><button type="button" id="reset-stock" class="button secondary">Reset</button></div>
+<p id="stock-status" role="status">Try checking out one toner cartridge.</p>
+<div class="table-scroll" tabindex="0" aria-label="Sample stock dashboard"><table><caption>Sample stock dashboard</caption><thead><tr><th scope="col">Item</th><th scope="col">Stock</th><th scope="col">Safety level</th><th scope="col">Status</th></tr></thead><tbody id="stock-rows"></tbody></table></div>
+<p class="demo-note">Flags appear here only. This demo does not send email or update any inventory system.</p></div>
+</article>
+</div>
+<noscript><p>The project links work without JavaScript. Enable JavaScript to try the two workflow demos.</p></noscript>
+</div></section>
+</main></body></html>
